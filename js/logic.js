@@ -1,13 +1,13 @@
    function verifyWithdrawal() {
-    let  totalBalance= Number(document.getElementById("totalBalance").value);
+    let  balance= Number(document.getElementById("balance").value);
     let withdrawalAmount = Number(document.getElementById("withdrawalAmount").value);
 
-    if (totalBalance < 0) {
-        document.getElementById("balance").textContent = "blocked"
-    } else if (withdrawalAmount > totalBalance) {
-        document.getElementById("balance").textContent = "deny"
-    }else if (totalBalance >= withdrawalAmount) {
-        document.getElementById("balance").textContent = "approve"
+    if (balance < 0) {
+        document.getElementById("status").textContent = "blocked"
+    } else if (withdrawalAmount > balance) {
+        document.getElementById("status").textContent = "deny"
+    }else if (balance >= withdrawalAmount) {
+        document.getElementById("status").textContent = "approve"
 
     }
 }
